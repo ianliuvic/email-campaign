@@ -63,6 +63,9 @@ email-campaign/
 | Weekly New Arrivals — 2026-W49 | `campaigns/2026-W49-new-arrivals/` | <https://email.wearhongxiu.com/campaigns/2026-W49-new-arrivals/> | 3zcafc360a75561e7e2f9e973a459430c6db4d06e370311aefe4e9c914a3bb2a23 | Draft（未发送） |
 <!-- WEEKLY:2026-W49-new-arrivals:ZOHO=3zcafc360a75561e7e2f9e973a459430c6db4d06e370311aefe4e9c914a3bb2a23 -->
 
+| Weekly New Arrivals — 2026-W50 | `campaigns/2026-W50-new-arrivals/` | <https://email.wearhongxiu.com/campaigns/2026-W50-new-arrivals/> | PENDING | Draft（未发送） |
+<!-- WEEKLY:2026-W50-new-arrivals:ZOHO=PENDING -->
+
 ## 新建邮件的流程
 
 1. 复制 `templates/base-template.html` 到 `campaigns/YYYY-MM-short-name/index.html`
