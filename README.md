@@ -66,8 +66,8 @@ email-campaign/
 | Weekly New Arrivals — 2026-W50 | `campaigns/2026-W50-new-arrivals/` | <https://email.wearhongxiu.com/campaigns/2026-W50-new-arrivals/> | 3z2b2ee0232b6fe04b711924ae4b989a6a3ada51b888b944b0baa62f4abca92491 | Draft（未发送） |
 <!-- WEEKLY:2026-W50-new-arrivals:ZOHO=3z2b2ee0232b6fe04b711924ae4b989a6a3ada51b888b944b0baa62f4abca92491 -->
 
-| Weekly New Arrivals — 2026-W51 | `campaigns/2026-W51-new-arrivals/` | <https://email.wearhongxiu.com/campaigns/2026-W51-new-arrivals/> | PENDING | Draft（未发送） |
-<!-- WEEKLY:2026-W51-new-arrivals:ZOHO=PENDING -->
+| Weekly New Arrivals — 2026-W51 | `campaigns/2026-W51-new-arrivals/` | <https://email.wearhongxiu.com/campaigns/2026-W51-new-arrivals/> | 3zcff20c2f7887c616fa314d43bf92da6038ee4ecf41fd28add0e84136d19a3639 | Draft（未发送） |
+<!-- WEEKLY:2026-W51-new-arrivals:ZOHO=3zcff20c2f7887c616fa314d43bf92da6038ee4ecf41fd28add0e84136d19a3639 -->
 
 ## 新建邮件的流程
 
